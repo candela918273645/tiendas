@@ -74,6 +74,8 @@ def main(local, dir_prod, cfg_path, html_path):
         st = int(num(p.get("stock")))
         if st <= 0:
             continue
+        if p.get("ocultoTienda"):  # "Ocultar de la tienda online" en Gestión
+            continue
         c = precio(p, "multContado")
         if c <= 0:
             continue
